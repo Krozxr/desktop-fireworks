@@ -1,0 +1,20 @@
+{
+  "name": "desktop-fireworks",
+  "version": "{{版本号}}",
+  "downloads": [
+    {
+      "platform": "windows-x64",
+      "file": "{{Windows文件名}}",
+      "download_url": "{{Windows下载链接}}",
+      "size": 0,
+      "sha256": "{{Windows文件SHA256}}"
+    },
+    {
+      "platform": "macos-universal",
+      "file": "{{Mac文件名}}",
+      "download_url": "{{Mac下载链接}}",
+      "size": 0,
+      "sha256": "{{Mac文件SHA256}}"
+    }
+  ]
+}
